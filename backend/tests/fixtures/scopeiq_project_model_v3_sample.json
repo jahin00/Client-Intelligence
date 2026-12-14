@@ -1,0 +1,2913 @@
+{
+  "schema_version": 1,
+  "tool": "ScopeIQ",
+  "status": "Draft",
+  "brief": {
+    "sha256": "887c9abfd166df54aed9bc9c662ceee3f69002adbc1738ec83db92af89d745cb",
+    "word_count": 338
+  },
+  "meta": {
+    "client_name": null,
+    "industry": null,
+    "currency": null,
+    "day_rate": null,
+    "team_size": null,
+    "stated_weeks": null,
+    "focus_factor": null
+  },
+  "industry": "Healthcare",
+  "completeness": {
+    "elements": [
+      {
+        "key": "goals",
+        "element": "Business goals / objectives",
+        "status": "vague",
+        "critical": true,
+        "severity": "High",
+        "evidence": "like Pathao but for home care. Our goal is to grow the service across Dhaka this yea",
+        "question": "What business outcome should this project achieve, and how will you know it worked?",
+        "why_it_matters": "Without a measurable outcome, scope cannot be prioritised or evaluated after launch.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume the stated goal is directional only; agree a measurable target in discovery before fixing scope.",
+        "rubric": "Specified = outcome with a number/target. Vague = goal stated without a measure. Absent = no goal.",
+        "provenance": "stated"
+      },
+      {
+        "key": "problem",
+        "element": "Problem statement",
+        "status": "specified",
+        "critical": true,
+        "severity": "High",
+        "evidence": "home healthcare service in Dhaka. Currently everything is managed over phone calls and notebooks, and we are losing track of bookings. Patients and their famili",
+        "question": "What is broken or missing today that this solution must fix?",
+        "why_it_matters": "The problem decides whether the requested solution is the right one; symptoms alone mislead scope.",
+        "owner_role": "Client sponsor / operations lead",
+        "default_assumption": "Assume the described pain is the real problem; validate root cause in discovery interviews.",
+        "rubric": "Specified = current process/pain described concretely. Vague = problem named only. Absent = solution requested with no problem.",
+        "provenance": "stated"
+      },
+      {
+        "key": "users",
+        "element": "Target users / customers",
+        "status": "specified",
+        "critical": true,
+        "severity": "High",
+        "evidence": "d mobile app, something modern and user-friendly, like Pathao but for home care. Our",
+        "question": "Exactly who will use this — which roles, roughly how many, and where are they located?",
+        "why_it_matters": "User roles and volumes drive features, permissions, performance targets and support load.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume the detected roles; volumes unknown, so no capacity/performance commitment is made.",
+        "rubric": "Specified = named roles (volumes ideally). Vague = generic 'users'. Absent = nobody identified.",
+        "provenance": "stated"
+      },
+      {
+        "key": "features",
+        "element": "Feature / requirement list",
+        "status": "specified",
+        "critical": true,
+        "severity": "High",
+        "evidence": "l. Please send us a proposal with features, cost and time estimate as soon as possible",
+        "question": "Which features are essential for launch (v1) and which can wait for later phases?",
+        "why_it_matters": "The feature set is the estimate; an unbounded list cannot be priced.",
+        "owner_role": "Client sponsor / product owner",
+        "default_assumption": "Assume detected features are v1; anything unlisted is a change request.",
+        "rubric": "Specified = itemised feature list. Vague = feature areas named only. Absent = no features.",
+        "provenance": "stated"
+      },
+      {
+        "key": "platforms",
+        "element": "Platforms (web / iOS / Android)",
+        "status": "specified",
+        "critical": false,
+        "severity": "Medium",
+        "evidence": "Subject: Website and app for our home nursing service — need",
+        "question": "Which platforms at launch — web only, or native/cross-platform mobile apps as well?",
+        "why_it_matters": "Each platform multiplies design, build and QA surface.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume responsive web only until platforms are confirmed.",
+        "rubric": "Specified = platforms named. Vague = 'app'/'online' only. Absent = not mentioned.",
+        "provenance": "stated"
+      },
+      {
+        "key": "budget",
+        "element": "Budget / budget range",
+        "status": "vague",
+        "critical": true,
+        "severity": "High",
+        "evidence": "we want to show them the platform. Budget should be reasonable cost, we will discuss a",
+        "question": "What budget range is approved for v1? The estimate can then be fitted to it instead of discovered against it.",
+        "why_it_matters": "Without a budget range the estimate cannot be fitted to affordability; scope negotiation has no anchor.",
+        "owner_role": "Client sponsor / finance owner",
+        "default_assumption": "No budget assumed. Estimate is presented as a range to test against an undisclosed budget — provisional.",
+        "rubric": "Specified = amount or range. Vague = 'reasonable budget' with no figure. Absent = money never mentioned.",
+        "provenance": "stated"
+      },
+      {
+        "key": "timeline",
+        "element": "Timeline / deadline",
+        "status": "specified",
+        "critical": false,
+        "severity": "Medium",
+        "evidence": "he designs. We need this launched within 6 weeks because we have a partnership discussion wi",
+        "question": "Is there a fixed launch date or event driving the timeline? What happens if it slips?",
+        "why_it_matters": "A fixed date forces scope/team trade-offs that must be explicit before signing.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume no fixed date; duration is a capacity-feasibility estimate, not a commitment.",
+        "rubric": "Specified = date or duration. Vague = 'ASAP/soon'. Absent = no timing.",
+        "provenance": "stated"
+      },
+      {
+        "key": "integrations",
+        "element": "Integrations / third-party services",
+        "status": "specified",
+        "critical": true,
+        "severity": "Medium",
+        "evidence": "and price - Payment online through bKash and cards, and also cash after the service -",
+        "question": "Which third-party services must be integrated, and who provides the accounts/API access?",
+        "why_it_matters": "Third-party integrations carry account access, sandbox, fees and failure modes outside the build team's control.",
+        "owner_role": "Client sponsor / operations lead",
+        "default_assumption": "Assume only the named services; client provides accounts/API access. Unnamed integrations are out of scope.",
+        "rubric": "Specified = services named. Vague = 'integrate with our system'. Absent = not mentioned.",
+        "provenance": "stated"
+      },
+      {
+        "key": "content",
+        "element": "Content / data readiness",
+        "status": "absent",
+        "critical": true,
+        "severity": "Medium",
+        "evidence": null,
+        "question": "Who supplies content, images and any existing data — and in what format and by when?",
+        "why_it_matters": "Content/data readiness and migration are classic hidden effort; late content stalls launch.",
+        "owner_role": "Client operations lead",
+        "default_assumption": "Assume client supplies all content/data in usable format; NO data migration is included until audited.",
+        "rubric": "Specified = who supplies what, in what form. Vague = content mentioned. Absent = silent.",
+        "provenance": "inferred"
+      },
+      {
+        "key": "metrics",
+        "element": "Success metrics / KPIs",
+        "status": "absent",
+        "critical": false,
+        "severity": "Medium",
+        "evidence": null,
+        "question": "Which numbers will you watch after launch to judge success (signups, bookings, revenue, retention)?",
+        "why_it_matters": "Without success measures there is no way to prove the project worked.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume launch KPIs will be agreed in discovery; analytics instrumentation is included, targets are not.",
+        "rubric": "Specified = named KPI/target. Vague = 'reports/insights'. Absent = no measure.",
+        "provenance": "inferred"
+      },
+      {
+        "key": "stakeholders",
+        "element": "Stakeholders / decision maker",
+        "status": "specified",
+        "critical": false,
+        "severity": "Low",
+        "evidence": "ll (4 people) and the manager will approve the designs. We need this launched within",
+        "question": "Who approves designs, scope changes and final delivery? Name one decision maker to avoid approval loops.",
+        "why_it_matters": "One named decision maker prevents approval loops; unnamed authority stalls every phase.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume a single client decision maker will be named at kickoff; approvals assumed within 3 working days.",
+        "rubric": "Specified = approver role/person identified. Vague = approval mentioned. Absent = nobody.",
+        "provenance": "stated"
+      },
+      {
+        "key": "design",
+        "element": "Design assets / Figma / brand",
+        "status": "absent",
+        "critical": false,
+        "severity": "Medium",
+        "evidence": null,
+        "question": "Do you have a logo, brand guidelines or Figma designs, or should design start from scratch?",
+        "why_it_matters": "Existing brand/Figma assets cut design effort; starting from scratch adds it.",
+        "owner_role": "Client sponsor / brand owner",
+        "default_assumption": "Assume design starts from scratch within the BA/design overhead line; no brand assets supplied.",
+        "rubric": "Specified = assets exist/are supplied. Vague = logo/brand mentioned. Absent = silent.",
+        "provenance": "inferred"
+      },
+      {
+        "key": "hosting",
+        "element": "Hosting / infrastructure",
+        "status": "absent",
+        "critical": false,
+        "severity": "Low",
+        "evidence": null,
+        "question": "Where will it be hosted, and who owns the domain/hosting accounts?",
+        "why_it_matters": "Hosting ownership affects deployment, costs and who holds production access.",
+        "owner_role": "Client sponsor / IT owner",
+        "default_assumption": "Assume cloud hosting arranged during delivery; hosting fees excluded from the estimate.",
+        "rubric": "Specified = hosting/domain position stated. Vague = mentioned only. Absent = silent.",
+        "provenance": "inferred"
+      },
+      {
+        "key": "maintenance",
+        "element": "Maintenance / support expectations",
+        "status": "absent",
+        "critical": false,
+        "severity": "Low",
+        "evidence": null,
+        "question": "After launch, who maintains it — and what response time do you expect for issues?",
+        "why_it_matters": "Post-launch support expectations are a recurring cost, not part of build effort.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume no support contract is included; post-launch support is priced separately.",
+        "rubric": "Specified = support expectation stated. Vague = mentioned. Absent = silent.",
+        "provenance": "inferred"
+      },
+      {
+        "key": "competitors",
+        "element": "Competitors / reference products",
+        "status": "absent",
+        "critical": false,
+        "severity": "Low",
+        "evidence": null,
+        "question": "Which existing products should we study — what do you like or dislike about each?",
+        "why_it_matters": "Reference products calibrate expectations; unnamed 'like X' comparisons hide scope.",
+        "owner_role": "Client sponsor",
+        "default_assumption": "Assume no reference product defines scope; competitor research is a scaffold task, not a fact source.",
+        "rubric": "Specified = reference named with what to take from it. Vague = name-dropped only. Absent = none.",
+        "provenance": "inferred"
+      }
+    ],
+    "counts": {
+      "specified": 7,
+      "vague": 2,
+      "absent": 6
+    },
+    "total_elements": 15,
+    "detected": 9,
+    "coverage_label": "9/15 elements detected (7 specified, 2 vague, 6 absent)",
+    "detection_disclosure": "Pattern-based detection of brief wording; presence is not quality. A human BA confirms each element before relying on it.",
+    "critical_blockers": [
+      {
+        "key": "content",
+        "element": "Content / data readiness"
+      }
+    ],
+    "critical_vague": [
+      {
+        "key": "goals",
+        "element": "Business goals / objectives"
+      },
+      {
+        "key": "budget",
+        "element": "Budget / budget range"
+      }
+    ],
+    "estimability_verdict": "Estimable with wide range",
+    "verdict_reason": "Estimate is provisional (critical absent: Content / data readiness; critical vague: Business goals / objectives, Budget / budget range). The P50-P80 range, not a point figure, is the honest output."
+  },
+  "elicitation_register": [
+    {
+      "id": "GAP-001",
+      "element_key": "content",
+      "element": "Content / data readiness",
+      "status": "absent",
+      "critical": true,
+      "question": "Who supplies content, images and any existing data — and in what format and by when?",
+      "why_it_matters": "Content/data readiness and migration are classic hidden effort; late content stalls launch.",
+      "owner_role": "Client operations lead",
+      "default_assumption": "Assume client supplies all content/data in usable format; NO data migration is included until audited.",
+      "priority_score": 8,
+      "priority": "High",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    },
+    {
+      "id": "GAP-002",
+      "element_key": "goals",
+      "element": "Business goals / objectives",
+      "status": "vague",
+      "critical": true,
+      "question": "What business outcome should this project achieve, and how will you know it worked?",
+      "why_it_matters": "Without a measurable outcome, scope cannot be prioritised or evaluated after launch.",
+      "owner_role": "Client sponsor",
+      "default_assumption": "Assume the stated goal is directional only; agree a measurable target in discovery before fixing scope.",
+      "priority_score": 6,
+      "priority": "Medium",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    },
+    {
+      "id": "GAP-003",
+      "element_key": "budget",
+      "element": "Budget / budget range",
+      "status": "vague",
+      "critical": true,
+      "question": "What budget range is approved for v1? The estimate can then be fitted to it instead of discovered against it.",
+      "why_it_matters": "Without a budget range the estimate cannot be fitted to affordability; scope negotiation has no anchor.",
+      "owner_role": "Client sponsor / finance owner",
+      "default_assumption": "No budget assumed. Estimate is presented as a range to test against an undisclosed budget — provisional.",
+      "priority_score": 6,
+      "priority": "Medium",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    },
+    {
+      "id": "GAP-004",
+      "element_key": "metrics",
+      "element": "Success metrics / KPIs",
+      "status": "absent",
+      "critical": false,
+      "question": "Which numbers will you watch after launch to judge success (signups, bookings, revenue, retention)?",
+      "why_it_matters": "Without success measures there is no way to prove the project worked.",
+      "owner_role": "Client sponsor",
+      "default_assumption": "Assume launch KPIs will be agreed in discovery; analytics instrumentation is included, targets are not.",
+      "priority_score": 4,
+      "priority": "Medium",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    },
+    {
+      "id": "GAP-005",
+      "element_key": "design",
+      "element": "Design assets / Figma / brand",
+      "status": "absent",
+      "critical": false,
+      "question": "Do you have a logo, brand guidelines or Figma designs, or should design start from scratch?",
+      "why_it_matters": "Existing brand/Figma assets cut design effort; starting from scratch adds it.",
+      "owner_role": "Client sponsor / brand owner",
+      "default_assumption": "Assume design starts from scratch within the BA/design overhead line; no brand assets supplied.",
+      "priority_score": 4,
+      "priority": "Medium",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    },
+    {
+      "id": "GAP-006",
+      "element_key": "hosting",
+      "element": "Hosting / infrastructure",
+      "status": "absent",
+      "critical": false,
+      "question": "Where will it be hosted, and who owns the domain/hosting accounts?",
+      "why_it_matters": "Hosting ownership affects deployment, costs and who holds production access.",
+      "owner_role": "Client sponsor / IT owner",
+      "default_assumption": "Assume cloud hosting arranged during delivery; hosting fees excluded from the estimate.",
+      "priority_score": 2,
+      "priority": "Low",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    },
+    {
+      "id": "GAP-007",
+      "element_key": "maintenance",
+      "element": "Maintenance / support expectations",
+      "status": "absent",
+      "critical": false,
+      "question": "After launch, who maintains it — and what response time do you expect for issues?",
+      "why_it_matters": "Post-launch support expectations are a recurring cost, not part of build effort.",
+      "owner_role": "Client sponsor",
+      "default_assumption": "Assume no support contract is included; post-launch support is priced separately.",
+      "priority_score": 2,
+      "priority": "Low",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    },
+    {
+      "id": "GAP-008",
+      "element_key": "competitors",
+      "element": "Competitors / reference products",
+      "status": "absent",
+      "critical": false,
+      "question": "Which existing products should we study — what do you like or dislike about each?",
+      "why_it_matters": "Reference products calibrate expectations; unnamed 'like X' comparisons hide scope.",
+      "owner_role": "Client sponsor",
+      "default_assumption": "Assume no reference product defines scope; competitor research is a scaffold task, not a fact source.",
+      "priority_score": 2,
+      "priority": "Low",
+      "answer_status": "Open — unanswered",
+      "provenance": "inferred"
+    }
+  ],
+  "facts": [
+    {
+      "fact": "Industry: Healthcare",
+      "provenance": "assumed",
+      "source": "Keyword pattern match on the brief (override in the sidebar)"
+    },
+    {
+      "fact": "Brief coverage: 9/15 elements detected (7 specified, 2 vague, 6 absent); verdict: Estimable with wide range",
+      "provenance": "inferred",
+      "source": "Pattern-based detection of brief wording; presence is not quality. A human BA confirms each element before relying on it."
+    },
+    {
+      "fact": "Roles detected: Customer / service user, Service provider / seller, Administrator / operations",
+      "provenance": "stated",
+      "source": "Role wording in the brief"
+    },
+    {
+      "fact": "Recommended approach: C — mobile is explicitly in scope; pair it with the option-B API backend.",
+      "provenance": "inferred",
+      "source": "Detected platforms/features; trade-offs listed for human decision"
+    },
+    {
+      "fact": "Estimate P50 113.92 / P80 121.19 person-days",
+      "provenance": "assumed",
+      "source": "Three-point (Beta-PERT) Monte Carlo + named overhead waterfall + derived contingency. Uncalibrated: no historical delivery data. Range, not a quote."
+    },
+    {
+      "fact": "Feature in scope: User registration & login (Must, 5 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: Families should be able to register and login, then book a caregiver or nurse for home visits — choose th | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Admin dashboard & management tools (Must, 6 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Online payments (gateway integration) (Must, 6 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: caregivers by area, service and price - Payment online through bKash and cards, and also cash after the ser | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Booking / appointment scheduling (Must, 7 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: uld be able to register and login, then book a caregiver or nurse for home visits — choose the service, | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Role-based access & permissions (Should, 4 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: User / provider profiles (Should, 4 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: and time, and their address - Caregiver profiles with photo, experience, services they offer and their rates | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Reports & analytics (Should, 5 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: bookings, caregivers, payments and see reports — how many bookings per day, which areas are busiest, etc. | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Search & filtering (Should, 4 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: d their rates, so families can choose - Search and filter caregivers by area, service and price - Payment | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Notifications (SMS / email / push) (Should, 4 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: , and also cash after the service - SMS notifications and reminders for bookings, for both the family and the ca | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Ratings & reviews (Should, 3 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: y and the caregiver - Families can give ratings and reviews after the visit is completed - An admin dashbo | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Feature in scope: Mobile apps (iOS + Android) (Should, 18 dev-days benchmark)",
+      "provenance": "stated",
+      "source": "Brief evidence: re busiest, etc. - The app should be on iOS and Android, and the website should work on mobile also - E | MoSCoW + days: catalogue assumption"
+    },
+    {
+      "fact": "Risk: Ambiguous language in the brief",
+      "provenance": "inferred",
+      "source": "11 vague phrase(s), e.g. 'user-friendly'"
+    },
+    {
+      "fact": "Risk: Payments without a security/refund position",
+      "provenance": "inferred",
+      "source": "Payment features requested; no mention of gateway security, refunds or reconciliation."
+    },
+    {
+      "fact": "Risk: Health data with no privacy/consent position",
+      "provenance": "inferred",
+      "source": "Healthcare brief handling personal health details; privacy, consent and access control are not mentioned."
+    },
+    {
+      "fact": "Risk: Two mobile platforms, no build approach decided",
+      "provenance": "inferred",
+      "source": "iOS + Android requested without stating native vs cross-platform."
+    },
+    {
+      "fact": "Risk: No success metrics defined",
+      "provenance": "inferred",
+      "source": "Brief states no KPI or success measure."
+    }
+  ],
+  "roles": [
+    "Customer / service user",
+    "Service provider / seller",
+    "Administrator / operations"
+  ],
+  "features": [
+    {
+      "key": "auth",
+      "feature": "User registration & login",
+      "category": "Accounts",
+      "moscow": "Must",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 5,
+      "evidence": "Families should be able to register and login, then book a caregiver or nurse for home visits — choose th",
+      "user_stories": "As a new user, I can register with email/phone and a password so that I can access my account. | As a returning user, I can log in and reset a forgotten password so that I am never locked out.",
+      "acceptance_criteria": "Registration rejects duplicate emails/phones with a clear message | Passwords are stored hashed; 5 failed logins trigger a temporary lock | Password reset link expires within 1 hour",
+      "depends_on": ""
+    },
+    {
+      "key": "dashboard",
+      "feature": "Admin dashboard & management tools",
+      "category": "Admin",
+      "moscow": "Must",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 6,
+      "evidence": "views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay",
+      "user_stories": "As an admin, I can manage users, content and operations from one dashboard. | As an admin, I see today's key numbers (orders/bookings, revenue, exceptions) at a glance.",
+      "acceptance_criteria": "Dashboard loads in under 3 seconds with production-sized data | Destructive actions ask for confirmation and are audit-logged | Dashboard respects role permissions",
+      "depends_on": "Role-based access & permissions"
+    },
+    {
+      "key": "payments",
+      "feature": "Online payments (gateway integration)",
+      "category": "Commerce",
+      "moscow": "Must",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 6,
+      "evidence": "caregivers by area, service and price - Payment online through bKash and cards, and also cash after the ser",
+      "user_stories": "As a customer, I can pay online through the gateway and get a receipt. | As an admin, I can reconcile payments against orders and process refunds.",
+      "acceptance_criteria": "Card/bank details never touch the platform's own servers (gateway-hosted) | Failed payments leave the order unpaid with a retry path — never half-paid | Every payment has a gateway transaction ID stored for reconciliation",
+      "depends_on": "Checkout & order management"
+    },
+    {
+      "key": "booking",
+      "feature": "Booking / appointment scheduling",
+      "category": "Core",
+      "moscow": "Must",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 7,
+      "evidence": "uld be able to register and login, then book a caregiver or nurse for home visits — choose the service,",
+      "user_stories": "As a customer, I can book a service/slot and receive confirmation so that I know my booking is secured. | As an admin, I can view, reschedule and cancel bookings from one calendar/list.",
+      "acceptance_criteria": "Double-booking the same slot is impossible (conflict check at save time) | Customer and provider both receive a confirmation notification | Cancellation follows the stated cancellation policy windows",
+      "depends_on": "User registration & login, Notifications (SMS / email / push)"
+    },
+    {
+      "key": "roles",
+      "feature": "Role-based access & permissions",
+      "category": "Accounts",
+      "moscow": "Should",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 4,
+      "evidence": "views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay",
+      "user_stories": "As an admin, I can assign roles to staff so that each person only sees what their job needs. | As a staff member, I only see menus and actions my role allows.",
+      "acceptance_criteria": "At least admin + one operational role are configurable without code changes | Direct URL access to a forbidden page returns an access-denied response | Role changes are written to the audit log",
+      "depends_on": "User registration & login"
+    },
+    {
+      "key": "profiles",
+      "feature": "User / provider profiles",
+      "category": "Accounts",
+      "moscow": "Should",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 4,
+      "evidence": "and time, and their address - Caregiver profiles with photo, experience, services they offer and their rates",
+      "user_stories": "As a user, I can view and edit my profile so that my details stay correct. | As a customer, I can view a provider's profile (photo, credentials, ratings) before booking.",
+      "acceptance_criteria": "Profile photo upload validates type and size | Public profiles show only fields marked public | Users can deactivate their own account",
+      "depends_on": "User registration & login"
+    },
+    {
+      "key": "reports",
+      "feature": "Reports & analytics",
+      "category": "Admin",
+      "moscow": "Should",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 5,
+      "evidence": "bookings, caregivers, payments and see reports — how many bookings per day, which areas are busiest, etc.",
+      "user_stories": "As a manager, I can generate period reports (sales, bookings, users) and export them to CSV/Excel. | As a manager, I can compare this period with the previous one.",
+      "acceptance_criteria": "Report totals reconcile exactly with the underlying records | Exports open correctly in Excel with proper headers | Reports respect the viewer's role permissions",
+      "depends_on": "Admin dashboard & management tools"
+    },
+    {
+      "key": "search",
+      "feature": "Search & filtering",
+      "category": "Core",
+      "moscow": "Should",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 4,
+      "evidence": "d their rates, so families can choose - Search and filter caregivers by area, service and price - Payment",
+      "user_stories": "As a user, I can search and filter listings so that I find a matching option in under a minute. | As a user, I get a helpful empty-results state with suggestions instead of a dead end.",
+      "acceptance_criteria": "Filters combine (e.g. area + price) and can be cleared in one click | Search returns results within 1 second on catalogue-sized data | Zero-result searches are logged for the admin",
+      "depends_on": "Catalogue / listings (services or products)"
+    },
+    {
+      "key": "notifications",
+      "feature": "Notifications (SMS / email / push)",
+      "category": "Engagement",
+      "moscow": "Should",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 4,
+      "evidence": ", and also cash after the service - SMS notifications and reminders for bookings, for both the family and the ca",
+      "user_stories": "As a user, I receive SMS/email/push updates at each important step so that I never have to chase status. | As an admin, I can see which notifications were delivered or failed.",
+      "acceptance_criteria": "Notifications trigger within 1 minute of the status change | Failed sends are logged with the provider's error | Users can opt out of marketing notifications (transactional ones continue)",
+      "depends_on": "User registration & login"
+    },
+    {
+      "key": "ratings",
+      "feature": "Ratings & reviews",
+      "category": "Engagement",
+      "moscow": "Should",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 3,
+      "evidence": "y and the caregiver - Families can give ratings and reviews after the visit is completed - An admin dashbo",
+      "user_stories": "As a customer, I can rate and review a completed service/order so that others can choose well. | As an admin, I can moderate reviews before they appear publicly.",
+      "acceptance_criteria": "Only customers with a completed order/booking can review it | Average rating recalculates immediately on approval | Abusive reviews can be hidden with a recorded reason",
+      "depends_on": "User / provider profiles"
+    },
+    {
+      "key": "mobile",
+      "feature": "Mobile apps (iOS + Android)",
+      "category": "Platform",
+      "moscow": "Should",
+      "provenance": "stated",
+      "moscow_provenance": "assumed",
+      "dev_days": 18,
+      "evidence": "re busiest, etc. - The app should be on iOS and Android, and the website should work on mobile also - E",
+      "user_stories": "As a mobile user, I can do everything core on the app that I can do on the web. | As an app user, I receive push notifications for important updates.",
+      "acceptance_criteria": "App passes store review requirements (privacy policy, account deletion path) | Core flows work on a mid-range Android device over 4G | App and web show identical prices/availability (single backend)",
+      "depends_on": "User registration & login, Notifications (SMS / email / push)"
+    }
+  ],
+  "unclassified_mentions": [
+    "Everything should be fast and simple and easy, best quality"
+  ],
+  "vague_hits": [
+    {
+      "phrase": "user-friendly",
+      "context": "d mobile app, something modern and user-friendly, like Pathao but for home care. Our goal is"
+    },
+    {
+      "phrase": "fast",
+      "context": "mobile also - Everything should be fast and simple and easy, best quality Our careg"
+    },
+    {
+      "phrase": "modern",
+      "context": "website and mobile app, something modern and user-friendly, like Pathao but for home"
+    },
+    {
+      "phrase": "etc.",
+      "context": "per day, which areas are busiest, etc. - The app should be on iOS and Android, and"
+    },
+    {
+      "phrase": "best quality",
+      "context": "hould be fast and simple and easy, best quality Our caregivers are mostly working from thei"
+    },
+    {
+      "phrase": "simple and easy",
+      "context": "so - Everything should be fast and simple and easy, best quality Our caregivers are mostly wor"
+    },
+    {
+      "phrase": "reasonable cost",
+      "context": "hem the platform. Budget should be reasonable cost, we will discuss after seeing the proposal."
+    },
+    {
+      "phrase": "as soon as possible",
+      "context": "h features, cost and time estimate as soon as possible. Thanks, HomeCare BD (sample client)"
+    },
+    {
+      "phrase": "asap",
+      "context": "me nursing service — need proposal ASAP Hello, We run a home healthcare service in"
+    },
+    {
+      "phrase": "everything",
+      "context": "thcare service in Dhaka. Currently everything is managed over phone calls and notebooks, a"
+    },
+    {
+      "phrase": "like pathao",
+      "context": "omething modern and user-friendly, like Pathao but for home care. Our goal is to grow the s"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Ambiguous language in the brief",
+      "evidence": "11 vague phrase(s), e.g. 'user-friendly'",
+      "impact": "Developers interpret it their way; the client expects something else — rework and disputes follow.",
+      "mitigation": "Replace each vague phrase with a measurable criterion during discovery (e.g. 'fast' -> 'pages load < 2s on 4G').",
+      "severity": "Medium",
+      "provenance": "inferred",
+      "in_spread": true,
+      "discrete_probability": null,
+      "discrete_impact_days": null,
+      "discrete_expected_days": 0.0,
+      "discrete_basis": "Uncertainty already carried in feature three-point spreads; adding EMV as well would double-count."
+    },
+    {
+      "risk": "Payments without a security/refund position",
+      "evidence": "Payment features requested; no mention of gateway security, refunds or reconciliation.",
+      "impact": "Chargebacks, failed-payment disputes and manual reconciliation work after launch.",
+      "mitigation": "Confirm gateway (e.g. SSLCommerz / bKash / Stripe by market), refund policy and who reconciles settlements — before build.",
+      "severity": "High",
+      "provenance": "inferred",
+      "in_spread": false,
+      "discrete_probability": 0.3,
+      "discrete_impact_days": 4.0,
+      "discrete_expected_days": 1.2,
+      "discrete_basis": "Gateway security/refund/reconciliation design if raised late. Probability/impact: analyst assumption, uncalibrated."
+    },
+    {
+      "risk": "Health data with no privacy/consent position",
+      "evidence": "Healthcare brief handling personal health details; privacy, consent and access control are not mentioned.",
+      "impact": "Trust and legal exposure; rework of data model and permissions if raised late.",
+      "mitigation": "Add a data-protection section to requirements: what is collected, who can see it, consent and retention rules.",
+      "severity": "High",
+      "provenance": "inferred",
+      "in_spread": false,
+      "discrete_probability": 0.3,
+      "discrete_impact_days": 5.0,
+      "discrete_expected_days": 1.5,
+      "discrete_basis": "Consent/access/retention rework for health data. Probability/impact: analyst assumption, uncalibrated."
+    },
+    {
+      "risk": "Two mobile platforms, no build approach decided",
+      "evidence": "iOS + Android requested without stating native vs cross-platform.",
+      "impact": "Native builds roughly double app effort; an undecided approach invalidates early estimates.",
+      "mitigation": "Decide in discovery: cross-platform (Flutter/React Native) for v1 unless a platform-specific feature forces native.",
+      "severity": "Medium",
+      "provenance": "inferred",
+      "in_spread": true,
+      "discrete_probability": null,
+      "discrete_impact_days": null,
+      "discrete_expected_days": 0.0,
+      "discrete_basis": "Uncertainty already carried in feature three-point spreads; adding EMV as well would double-count."
+    },
+    {
+      "risk": "No success metrics defined",
+      "evidence": "Brief states no KPI or success measure.",
+      "impact": "No way to prove the project worked; scope debates replace measurement after launch.",
+      "mitigation": "Agree 2–3 launch KPIs in the proposal (bookings, signups, conversion) and instrument analytics from day one.",
+      "severity": "Medium",
+      "provenance": "inferred",
+      "in_spread": false,
+      "discrete_probability": 0.4,
+      "discrete_impact_days": 2.0,
+      "discrete_expected_days": 0.8,
+      "discrete_basis": "KPI definition + extra instrumentation if agreed late. Probability/impact: analyst assumption, uncalibrated."
+    }
+  ],
+  "scope": {
+    "in_scope": [
+      {
+        "item": "User registration & login",
+        "moscow": "Must",
+        "provenance": "stated",
+        "evidence": "Families should be able to register and login, then book a caregiver or nurse for home visits — choose th"
+      },
+      {
+        "item": "Admin dashboard & management tools",
+        "moscow": "Must",
+        "provenance": "stated",
+        "evidence": "views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay"
+      },
+      {
+        "item": "Online payments (gateway integration)",
+        "moscow": "Must",
+        "provenance": "stated",
+        "evidence": "caregivers by area, service and price - Payment online through bKash and cards, and also cash after the ser"
+      },
+      {
+        "item": "Booking / appointment scheduling",
+        "moscow": "Must",
+        "provenance": "stated",
+        "evidence": "uld be able to register and login, then book a caregiver or nurse for home visits — choose the service,"
+      },
+      {
+        "item": "Role-based access & permissions",
+        "moscow": "Should",
+        "provenance": "stated",
+        "evidence": "views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay"
+      },
+      {
+        "item": "User / provider profiles",
+        "moscow": "Should",
+        "provenance": "stated",
+        "evidence": "and time, and their address - Caregiver profiles with photo, experience, services they offer and their rates"
+      },
+      {
+        "item": "Reports & analytics",
+        "moscow": "Should",
+        "provenance": "stated",
+        "evidence": "bookings, caregivers, payments and see reports — how many bookings per day, which areas are busiest, etc."
+      },
+      {
+        "item": "Search & filtering",
+        "moscow": "Should",
+        "provenance": "stated",
+        "evidence": "d their rates, so families can choose - Search and filter caregivers by area, service and price - Payment"
+      },
+      {
+        "item": "Notifications (SMS / email / push)",
+        "moscow": "Should",
+        "provenance": "stated",
+        "evidence": ", and also cash after the service - SMS notifications and reminders for bookings, for both the family and the ca"
+      },
+      {
+        "item": "Ratings & reviews",
+        "moscow": "Should",
+        "provenance": "stated",
+        "evidence": "y and the caregiver - Families can give ratings and reviews after the visit is completed - An admin dashbo"
+      },
+      {
+        "item": "Mobile apps (iOS + Android)",
+        "moscow": "Should",
+        "provenance": "stated",
+        "evidence": "re busiest, etc. - The app should be on iOS and Android, and the website should work on mobile also - E"
+      }
+    ],
+    "out_of_scope": [
+      {
+        "item": "Native iOS/Android apps (unless listed in features)",
+        "provenance": "assumed",
+        "reason": "Standard exclusion unless explicitly scoped and priced after discovery."
+      },
+      {
+        "item": "Content writing & product photography",
+        "provenance": "assumed",
+        "reason": "Standard exclusion unless explicitly scoped and priced after discovery."
+      },
+      {
+        "item": "Paid marketing / SEO campaigns",
+        "provenance": "assumed",
+        "reason": "Standard exclusion unless explicitly scoped and priced after discovery."
+      },
+      {
+        "item": "Hardware, devices & third-party subscription fees",
+        "provenance": "assumed",
+        "reason": "Standard exclusion unless explicitly scoped and priced after discovery."
+      },
+      {
+        "item": "Data migration from legacy systems (unless scoped after audit)",
+        "provenance": "assumed",
+        "reason": "Standard exclusion unless explicitly scoped and priced after discovery."
+      },
+      {
+        "item": "Features listed as Won't/Could in a later phase",
+        "provenance": "assumed",
+        "reason": "Standard exclusion unless explicitly scoped and priced after discovery."
+      }
+    ],
+    "could_phase_candidates": [],
+    "note": "Exclusions are part of the scope. Anything not listed as in scope is out of scope until added by an approved change request."
+  },
+  "acd_log": {
+    "assumptions": [
+      {
+        "id": "ASM-001",
+        "statement": "Client provides content, brand assets and third-party account access on schedule.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-002",
+        "statement": "One decision maker approves each phase within 3 working days.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-003",
+        "statement": "Estimates assume the detected feature set; new features are estimated as change requests.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-004",
+        "statement": "Day rate BDT 8,000 is a user-supplied blended rate for an internal estimate only (excludes margin, tax, hosting, licences, third-party fees, post-go-live support); team size 3, focus factor 0.8.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-005",
+        "statement": "Estimate is uncalibrated (no historical delivery data); the P50-P80 range is the output, not a point figure or quote.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-006",
+        "statement": "Management reserve is not included; it is a commercial decision for a human.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-007",
+        "statement": "Default for open gap GAP-001 (Content / data readiness): Assume client supplies all content/data in usable format; NO data migration is included until audited.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-008",
+        "statement": "Default for open gap GAP-002 (Business goals / objectives): Assume the stated goal is directional only; agree a measurable target in discovery before fixing scope.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-009",
+        "statement": "Default for open gap GAP-003 (Budget / budget range): No budget assumed. Estimate is presented as a range to test against an undisclosed budget — provisional.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-010",
+        "statement": "Default for open gap GAP-004 (Success metrics / KPIs): Assume launch KPIs will be agreed in discovery; analytics instrumentation is included, targets are not.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-011",
+        "statement": "Default for open gap GAP-005 (Design assets / Figma / brand): Assume design starts from scratch within the BA/design overhead line; no brand assets supplied.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-012",
+        "statement": "Default for open gap GAP-006 (Hosting / infrastructure): Assume cloud hosting arranged during delivery; hosting fees excluded from the estimate.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-013",
+        "statement": "Default for open gap GAP-007 (Maintenance / support expectations): Assume no support contract is included; post-launch support is priced separately.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "ASM-014",
+        "statement": "Default for open gap GAP-008 (Competitors / reference products): Assume no reference product defines scope; competitor research is a scaffold task, not a fact source.",
+        "provenance": "assumed",
+        "status": "Draft — confirm in discovery"
+      }
+    ],
+    "constraints": [
+      {
+        "id": "CON-001",
+        "statement": "Platforms named in the brief are treated as launch scope.",
+        "provenance": "stated",
+        "status": "Draft — confirm in discovery"
+      },
+      {
+        "id": "CON-002",
+        "statement": "Budget range not specified; affordability of the P50-P80 range is untested.",
+        "provenance": "inferred",
+        "status": "Open"
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "DEP-001",
+        "statement": "Client provides content, brand assets and third-party account/API access on schedule.",
+        "provenance": "assumed",
+        "owner_role": "Client sponsor / operations lead",
+        "status": "Draft"
+      },
+      {
+        "id": "DEP-002",
+        "statement": "One named client decision maker approves each phase (assumed within 3 working days).",
+        "provenance": "assumed",
+        "owner_role": "Client sponsor",
+        "status": "Draft"
+      },
+      {
+        "id": "DEP-003",
+        "statement": "Payment/SMS gateway accounts, sandbox access and settlement ownership confirmed before build (where in scope).",
+        "provenance": "assumed",
+        "owner_role": "Client sponsor / finance owner",
+        "status": "Draft"
+      }
+    ],
+    "decisions": [
+      {
+        "id": "DEC-001",
+        "decision": "Solution approach: C — mobile is explicitly in scope; pair it with the option-B API backend.",
+        "basis": "Detected features/platforms in the brief",
+        "status": "Proposed — client approval pending",
+        "provenance": "inferred"
+      },
+      {
+        "id": "DEC-002",
+        "decision": "v1 scope = detected features at their MoSCoW priorities (Scope Studio edits are change requests)",
+        "basis": "Brief evidence per feature (traceability matrix)",
+        "status": "Proposed — client approval pending",
+        "provenance": "inferred"
+      },
+      {
+        "id": "DEC-003",
+        "decision": "Estimate basis: three-point Monte Carlo range + named overhead waterfall + derived contingency (uncalibrated)",
+        "basis": "9/15 elements detected (7 specified, 2 vague, 6 absent); verdict: Estimable with wide range",
+        "status": "Proposed — client approval pending",
+        "provenance": "inferred"
+      },
+      {
+        "id": "DEC-004",
+        "decision": "Mobile build approach (cross-platform vs native) for iOS + Android",
+        "basis": "Both platforms requested; approach not stated in the brief",
+        "status": "Open — decide in discovery (estimate assumes cross-platform)",
+        "provenance": "inferred"
+      }
+    ]
+  },
+  "estimate": {
+    "method": "Three-point (Beta-PERT) Monte Carlo + named overhead waterfall + derived contingency. Uncalibrated: no historical delivery data. Range, not a quote.",
+    "three_point": [
+      {
+        "key": "auth",
+        "feature": "User registration & login",
+        "moscow": "Must",
+        "most_likely_days": 5.0,
+        "optimistic_days": 3.75,
+        "pessimistic_days": 8.0,
+        "expected_days": 5.29,
+        "sigma_days": 0.708,
+        "uncertainty_class": "Medium",
+        "linked_open_questions": [],
+        "flags": [
+          "regulatory/privacy-sensitive"
+        ],
+        "spread_basis": "Medium uncertainty (-25% / +60%): 0 linked open question(s), 1 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "dashboard",
+        "feature": "Admin dashboard & management tools",
+        "moscow": "Must",
+        "most_likely_days": 6.0,
+        "optimistic_days": 4.2,
+        "pessimistic_days": 12.0,
+        "expected_days": 6.7,
+        "sigma_days": 1.3,
+        "uncertainty_class": "High",
+        "linked_open_questions": [
+          "goals",
+          "metrics",
+          "design"
+        ],
+        "flags": [
+          "data/content unknown (migration risk)",
+          "regulatory/privacy-sensitive"
+        ],
+        "spread_basis": "High uncertainty (-30% / +100%): 3 linked open question(s), 2 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "payments",
+        "feature": "Online payments (gateway integration)",
+        "moscow": "Must",
+        "most_likely_days": 6.0,
+        "optimistic_days": 4.5,
+        "pessimistic_days": 9.6,
+        "expected_days": 6.35,
+        "sigma_days": 0.85,
+        "uncertainty_class": "Medium",
+        "linked_open_questions": [],
+        "flags": [
+          "external integration",
+          "regulatory/privacy-sensitive"
+        ],
+        "spread_basis": "Medium uncertainty (-25% / +60%): 0 linked open question(s), 2 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "booking",
+        "feature": "Booking / appointment scheduling",
+        "moscow": "Must",
+        "most_likely_days": 7.0,
+        "optimistic_days": 5.25,
+        "pessimistic_days": 11.2,
+        "expected_days": 7.41,
+        "sigma_days": 0.992,
+        "uncertainty_class": "Medium",
+        "linked_open_questions": [],
+        "flags": [
+          "regulatory/privacy-sensitive"
+        ],
+        "spread_basis": "Medium uncertainty (-25% / +60%): 0 linked open question(s), 1 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "roles",
+        "feature": "Role-based access & permissions",
+        "moscow": "Should",
+        "most_likely_days": 4.0,
+        "optimistic_days": 3.0,
+        "pessimistic_days": 6.4,
+        "expected_days": 4.23,
+        "sigma_days": 0.567,
+        "uncertainty_class": "Medium",
+        "linked_open_questions": [],
+        "flags": [
+          "regulatory/privacy-sensitive"
+        ],
+        "spread_basis": "Medium uncertainty (-25% / +60%): 0 linked open question(s), 1 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "profiles",
+        "feature": "User / provider profiles",
+        "moscow": "Should",
+        "most_likely_days": 4.0,
+        "optimistic_days": 2.8,
+        "pessimistic_days": 8.0,
+        "expected_days": 4.47,
+        "sigma_days": 0.867,
+        "uncertainty_class": "High",
+        "linked_open_questions": [
+          "content",
+          "design"
+        ],
+        "flags": [
+          "data/content unknown (migration risk)",
+          "regulatory/privacy-sensitive"
+        ],
+        "spread_basis": "High uncertainty (-30% / +100%): 2 linked open question(s), 2 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "reports",
+        "feature": "Reports & analytics",
+        "moscow": "Should",
+        "most_likely_days": 5.0,
+        "optimistic_days": 3.5,
+        "pessimistic_days": 10.0,
+        "expected_days": 5.58,
+        "sigma_days": 1.083,
+        "uncertainty_class": "High",
+        "linked_open_questions": [
+          "content",
+          "goals",
+          "metrics"
+        ],
+        "flags": [
+          "data/content unknown (migration risk)"
+        ],
+        "spread_basis": "High uncertainty (-30% / +100%): 3 linked open question(s), 1 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "search",
+        "feature": "Search & filtering",
+        "moscow": "Should",
+        "most_likely_days": 4.0,
+        "optimistic_days": 3.4,
+        "pessimistic_days": 5.2,
+        "expected_days": 4.1,
+        "sigma_days": 0.3,
+        "uncertainty_class": "Low",
+        "linked_open_questions": [],
+        "flags": [],
+        "spread_basis": "Low uncertainty (-15% / +30%): 0 linked open question(s), 0 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "notifications",
+        "feature": "Notifications (SMS / email / push)",
+        "moscow": "Should",
+        "most_likely_days": 4.0,
+        "optimistic_days": 3.0,
+        "pessimistic_days": 6.4,
+        "expected_days": 4.23,
+        "sigma_days": 0.567,
+        "uncertainty_class": "Medium",
+        "linked_open_questions": [],
+        "flags": [
+          "external integration"
+        ],
+        "spread_basis": "Medium uncertainty (-25% / +60%): 0 linked open question(s), 1 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "ratings",
+        "feature": "Ratings & reviews",
+        "moscow": "Should",
+        "most_likely_days": 3.0,
+        "optimistic_days": 2.55,
+        "pessimistic_days": 3.9,
+        "expected_days": 3.08,
+        "sigma_days": 0.225,
+        "uncertainty_class": "Low",
+        "linked_open_questions": [],
+        "flags": [],
+        "spread_basis": "Low uncertainty (-15% / +30%): 0 linked open question(s), 0 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      },
+      {
+        "key": "mobile",
+        "feature": "Mobile apps (iOS + Android)",
+        "moscow": "Should",
+        "most_likely_days": 18.0,
+        "optimistic_days": 12.6,
+        "pessimistic_days": 36.0,
+        "expected_days": 20.1,
+        "sigma_days": 3.9,
+        "uncertainty_class": "High",
+        "linked_open_questions": [
+          "design",
+          "hosting"
+        ],
+        "flags": [
+          "new platform/tech surface"
+        ],
+        "spread_basis": "High uncertainty (-30% / +100%): 2 linked open question(s), 1 flag(s). analyst assumption, uncalibrated.",
+        "provenance": "stated"
+      }
+    ],
+    "dev_most_likely_days": 66.0,
+    "dev_expected_days": 71.54,
+    "overheads": [
+      {
+        "key": "ba_design",
+        "label": "BA / UX design",
+        "pct": 15.0,
+        "basis": "Discovery, requirements, UX/UI design. analyst assumption, uncalibrated."
+      },
+      {
+        "key": "qa",
+        "label": "QA & testing",
+        "pct": 20.0,
+        "basis": "Functional/integration/regression testing and UAT support. analyst assumption, uncalibrated."
+      },
+      {
+        "key": "pm",
+        "label": "Project management",
+        "pct": 12.0,
+        "basis": "Planning, coordination, reporting, change control. analyst assumption, uncalibrated."
+      },
+      {
+        "key": "deployment_uat_training",
+        "label": "Deployment, UAT & training",
+        "pct": 8.0,
+        "basis": "Environments, release, client UAT support, training and handover. Explicit line (previously hidden/absent). analyst assumption, uncalibrated."
+      }
+    ],
+    "overhead_factor": 0.55,
+    "waterfall": [
+      {
+        "line": "Development (expected, three-point)",
+        "days": 71.54,
+        "basis": "Sum of per-feature E=(O+4M+P)/6; M = catalogue benchmark. analyst assumption, uncalibrated.",
+        "provenance": "assumed"
+      },
+      {
+        "line": "BA / UX design (15% of expected dev)",
+        "days": 10.73,
+        "basis": "Discovery, requirements, UX/UI design. analyst assumption, uncalibrated.",
+        "provenance": "assumed"
+      },
+      {
+        "line": "QA & testing (20% of expected dev)",
+        "days": 14.31,
+        "basis": "Functional/integration/regression testing and UAT support. analyst assumption, uncalibrated.",
+        "provenance": "assumed"
+      },
+      {
+        "line": "Project management (12% of expected dev)",
+        "days": 8.58,
+        "basis": "Planning, coordination, reporting, change control. analyst assumption, uncalibrated.",
+        "provenance": "assumed"
+      },
+      {
+        "line": "Deployment, UAT & training (8% of expected dev)",
+        "days": 5.72,
+        "basis": "Environments, release, client UAT support, training and handover. Explicit line (previously hidden/absent). analyst assumption, uncalibrated.",
+        "provenance": "assumed"
+      },
+      {
+        "line": "Contingency (derived: P80 spread + discrete-risk EMV)",
+        "days": 10.31,
+        "basis": "P80-minus-expected spread 6.81 days + discrete-risk expected value 3.5 days (in_spread risks excluded, no double count). Not a flat percentage.",
+        "provenance": "assumed"
+      },
+      {
+        "line": "Planned total (P80 basis)",
+        "days": 121.19,
+        "basis": "Waterfall sum. Management reserve is a commercial decision and is NOT included.",
+        "provenance": "assumed"
+      }
+    ],
+    "expected_pre_contingency_days": 110.88,
+    "monte_carlo": {
+      "draws": 10000,
+      "seed": 42,
+      "p50_dev_days": 71.24,
+      "p80_dev_days": 75.93,
+      "mean_dev_days": 71.6,
+      "method": "Beta-PERT per feature, seeded Monte Carlo; features assumed independent (see correlation bounds). analyst assumption, uncalibrated."
+    },
+    "p50_days": 113.92,
+    "p80_days": 121.19,
+    "contingency_days": 10.31,
+    "contingency_spread_days": 6.81,
+    "contingency_discrete_emv_days": 3.5,
+    "contingency_basis": "Derived: (Monte Carlo P80 - expected) + sum(probability x impact) for discrete risks only (in_spread=False).",
+    "management_reserve_days": null,
+    "management_reserve_note": "Left empty — a commercial decision for a human, never auto-added.",
+    "correlation_bounds": {
+      "independent_sigma_days": 7.24,
+      "independent_p80_days": 116.97,
+      "fully_correlated_sigma_days": 17.61,
+      "fully_correlated_p80_days": 125.7,
+      "basis": "Normal-approximation P80 = expected + 0.8416*sigma, shown only as correlation sensitivity bounds around the Monte Carlo result."
+    },
+    "duration": {
+      "formula": "weeks = person_days / (team_size x 5 working days x focus_factor)",
+      "team_size": 3,
+      "focus_factor": 0.8,
+      "focus_factor_basis": "analyst assumption, uncalibrated (meetings, support, context-switching).",
+      "p50": {
+        "person_days": 113.92,
+        "weeks_computed": 9.49,
+        "weeks_rounded_up_half": 9.5
+      },
+      "p80": {
+        "person_days": 121.19,
+        "weeks_computed": 10.1,
+        "weeks_rounded_up_half": 10.5
+      },
+      "label": "Capacity-feasibility only: assumes work parallelises across the team; no critical-path analysis. Not a delivery-date commitment."
+    },
+    "cost": {
+      "currency": "BDT",
+      "day_rate": 8000.0,
+      "rate_basis": "User-supplied blended day rate; internal estimate only — excludes margin, tax/VAT, hosting, licences, third-party fees and post-go-live support.",
+      "p50_cost": 911360,
+      "p80_cost": 969520,
+      "label": "Internal P50-P80 cost range at the user-supplied rate. Not a price or quote."
+    },
+    "phases": [
+      {
+        "phase": "Discovery & requirements",
+        "days": 9.7,
+        "weeks": 0.81
+      },
+      {
+        "phase": "UX/UI design",
+        "days": 20.6,
+        "weeks": 1.72
+      },
+      {
+        "phase": "Development",
+        "days": 66.7,
+        "weeks": 5.55
+      },
+      {
+        "phase": "QA & UAT",
+        "days": 14.5,
+        "weeks": 1.21
+      },
+      {
+        "phase": "Launch & handover",
+        "days": 9.7,
+        "weeks": 0.81
+      }
+    ],
+    "dev_days": 66.0,
+    "design_days": 10.73,
+    "qa_days": 14.31,
+    "pm_days": 8.58,
+    "subtotal_days": 110.88,
+    "contingency_pct": 9.3,
+    "likely_days": 121.19,
+    "low_days": 113.92,
+    "high_days": 121.19,
+    "likely_cost": 969520,
+    "low_cost": 911360,
+    "high_cost": 969520,
+    "likely_weeks": 10.5
+  },
+  "nfrs": [
+    {
+      "area": "Performance",
+      "requirement": "Key pages/actions respond within 2 seconds at expected peak load",
+      "why": "Slow platforms lose users; 'fast' in a brief is not measurable until it is a number."
+    },
+    {
+      "area": "Security",
+      "requirement": "HTTPS everywhere, hashed passwords, role-checked access on every restricted page",
+      "why": "Baseline for any system holding user accounts."
+    },
+    {
+      "area": "Availability & backup",
+      "requirement": "Automated daily backups with a tested restore, target uptime agreed (e.g. 99.5%)",
+      "why": "Backups that were never restored are a hope, not a plan."
+    },
+    {
+      "area": "Usability",
+      "requirement": "Core flows completable on a mid-range Android phone over 4G",
+      "why": "That is the real device/network most customers use."
+    },
+    {
+      "area": "Payments integrity",
+      "requirement": "Payment state machine with idempotent callbacks; daily reconciliation report",
+      "why": "Duplicate or lost payment callbacks are the most expensive class of bug in commerce."
+    },
+    {
+      "area": "Privacy (health data)",
+      "requirement": "Health/personal data encrypted at rest, access audit-logged, consent recorded",
+      "why": "Health data carries legal and reputational risk far beyond ordinary user data."
+    },
+    {
+      "area": "Mobile quality",
+      "requirement": "App size and offline behaviour agreed; crash reporting enabled from day one",
+      "why": "Store ratings are decided by the worst devices, not the test phone."
+    },
+    {
+      "area": "Analytics",
+      "requirement": "The agreed success metrics are instrumented from launch day (events + dashboard)",
+      "why": "Retrofitting measurement after launch loses the baseline the KPIs need."
+    }
+  ],
+  "entities": [
+    "AuditLog",
+    "Booking",
+    "DeviceToken",
+    "Invoice",
+    "Notification",
+    "Payment",
+    "Permission",
+    "Refund",
+    "Review",
+    "Role",
+    "SearchLog",
+    "TimeSlot",
+    "User",
+    "UserProfile"
+  ],
+  "traceability_summary": {
+    "counts": {
+      "objectives": 2,
+      "br": 6,
+      "fr": 11,
+      "nfr": 8,
+      "ac": 41,
+      "tc": 41,
+      "gaps": 0
+    },
+    "validation_coverage_pct": 100.0,
+    "gaps": []
+  },
+  "traceability_graph": {
+    "objectives": [
+      {
+        "id": "OBJ-001",
+        "objective": "Resolve the problem stated in the brief",
+        "evidence": "home healthcare service in Dhaka. Currently everything is managed over phone calls and notebooks, and we are losing track of bookings. Patients and their famili",
+        "source": "client-provided"
+      },
+      {
+        "id": "OBJ-002",
+        "objective": "Achieve the business goal stated in the brief",
+        "evidence": "like Pathao but for home care. Our goal is to grow the service across Dhaka this yea",
+        "source": "client-provided"
+      }
+    ],
+    "business_requirements": [
+      {
+        "id": "BR-001",
+        "objective_id": "OBJ-001",
+        "requirement": "Resolve the problem stated in the brief",
+        "evidence": "home healthcare service in Dhaka. Currently everything is managed over phone calls and notebooks, and we are losing track of bookings. Patients and their famili",
+        "status": "Stated in brief",
+        "moscow": "Should",
+        "objective_ids": [
+          "OBJ-001"
+        ]
+      },
+      {
+        "id": "BR-002",
+        "objective_id": "OBJ-002",
+        "requirement": "Achieve the business goal stated in the brief",
+        "evidence": "like Pathao but for home care. Our goal is to grow the service across Dhaka this yea",
+        "status": "Stated in brief",
+        "moscow": "Should",
+        "objective_ids": [
+          "OBJ-002"
+        ]
+      },
+      {
+        "id": "BR-003",
+        "objective_id": "OBJ-001",
+        "requirement": "Serve the target users named in the brief",
+        "evidence": "d mobile app, something modern and user-friendly, like Pathao but for home care. Our",
+        "status": "Stated in brief",
+        "moscow": "Should",
+        "objective_ids": [
+          "OBJ-001"
+        ]
+      },
+      {
+        "id": "BR-004",
+        "objective_id": "OBJ-001",
+        "requirement": "Deliver on the platforms named in the brief",
+        "evidence": "Subject: Website and app for our home nursing service — need",
+        "status": "Stated in brief",
+        "moscow": "Should",
+        "objective_ids": [
+          "OBJ-001"
+        ]
+      },
+      {
+        "id": "BR-005",
+        "objective_id": "OBJ-001",
+        "requirement": "Integrate with the third-party services named in the brief",
+        "evidence": "and price - Payment online through bKash and cards, and also cash after the service -",
+        "status": "Stated in brief",
+        "moscow": "Should",
+        "objective_ids": [
+          "OBJ-001"
+        ]
+      },
+      {
+        "id": "BR-006",
+        "objective_id": "OBJ-001",
+        "requirement": "Provide the feature set requested in the brief",
+        "evidence": "l. Please send us a proposal with features, cost and time estimate as soon as possible",
+        "status": "Stated in brief",
+        "moscow": "Must",
+        "objective_ids": [
+          "OBJ-001"
+        ]
+      }
+    ],
+    "requirements": [
+      {
+        "id": "FR-001",
+        "kind": "FR",
+        "text": "User registration & login",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-001",
+          "AC-002",
+          "AC-003"
+        ],
+        "feature_key": "auth",
+        "evidence": "Families should be able to register and login, then book a caregiver or nurse for home visits — choose th",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-002",
+        "kind": "FR",
+        "text": "Admin dashboard & management tools",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-004",
+          "AC-005",
+          "AC-006"
+        ],
+        "feature_key": "dashboard",
+        "evidence": "views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-003",
+        "kind": "FR",
+        "text": "Online payments (gateway integration)",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-007",
+          "AC-008",
+          "AC-009"
+        ],
+        "feature_key": "payments",
+        "evidence": "caregivers by area, service and price - Payment online through bKash and cards, and also cash after the ser",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-004",
+        "kind": "FR",
+        "text": "Booking / appointment scheduling",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-010",
+          "AC-011",
+          "AC-012"
+        ],
+        "feature_key": "booking",
+        "evidence": "uld be able to register and login, then book a caregiver or nurse for home visits — choose the service,",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-005",
+        "kind": "FR",
+        "text": "Role-based access & permissions",
+        "moscow": "Should",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-013",
+          "AC-014",
+          "AC-015"
+        ],
+        "feature_key": "roles",
+        "evidence": "views after the visit is completed - An admin dashboard for our operations team to manage bookings, caregivers, pay",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-006",
+        "kind": "FR",
+        "text": "User / provider profiles",
+        "moscow": "Should",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-016",
+          "AC-017",
+          "AC-018"
+        ],
+        "feature_key": "profiles",
+        "evidence": "and time, and their address - Caregiver profiles with photo, experience, services they offer and their rates",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-007",
+        "kind": "FR",
+        "text": "Reports & analytics",
+        "moscow": "Should",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-019",
+          "AC-020",
+          "AC-021"
+        ],
+        "feature_key": "reports",
+        "evidence": "bookings, caregivers, payments and see reports — how many bookings per day, which areas are busiest, etc.",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-008",
+        "kind": "FR",
+        "text": "Search & filtering",
+        "moscow": "Should",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-022",
+          "AC-023",
+          "AC-024"
+        ],
+        "feature_key": "search",
+        "evidence": "d their rates, so families can choose - Search and filter caregivers by area, service and price - Payment",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-009",
+        "kind": "FR",
+        "text": "Notifications (SMS / email / push)",
+        "moscow": "Should",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-025",
+          "AC-026",
+          "AC-027"
+        ],
+        "feature_key": "notifications",
+        "evidence": ", and also cash after the service - SMS notifications and reminders for bookings, for both the family and the ca",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-010",
+        "kind": "FR",
+        "text": "Ratings & reviews",
+        "moscow": "Should",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-028",
+          "AC-029",
+          "AC-030"
+        ],
+        "feature_key": "ratings",
+        "evidence": "y and the caregiver - Families can give ratings and reviews after the visit is completed - An admin dashbo",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "FR-011",
+        "kind": "FR",
+        "text": "Mobile apps (iOS + Android)",
+        "moscow": "Should",
+        "br_ids": [
+          "BR-006"
+        ],
+        "ac_ids": [
+          "AC-031",
+          "AC-032",
+          "AC-033"
+        ],
+        "feature_key": "mobile",
+        "evidence": "re busiest, etc. - The app should be on iOS and Android, and the website should work on mobile also - E",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-001",
+        "kind": "NFR",
+        "text": "Performance: Key pages/actions respond within 2 seconds at expected peak load",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-034"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-002",
+        "kind": "NFR",
+        "text": "Security: HTTPS everywhere, hashed passwords, role-checked access on every restricted page",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-035"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-003",
+        "kind": "NFR",
+        "text": "Availability & backup: Automated daily backups with a tested restore, target uptime agreed (e.g. 99.5%)",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-036"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-004",
+        "kind": "NFR",
+        "text": "Usability: Core flows completable on a mid-range Android phone over 4G",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-037"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-005",
+        "kind": "NFR",
+        "text": "Payments integrity: Payment state machine with idempotent callbacks; daily reconciliation report",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-038"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-006",
+        "kind": "NFR",
+        "text": "Privacy (health data): Health/personal data encrypted at rest, access audit-logged, consent recorded",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-039"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-007",
+        "kind": "NFR",
+        "text": "Mobile quality: App size and offline behaviour agreed; crash reporting enabled from day one",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-040"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      },
+      {
+        "id": "NFR-008",
+        "kind": "NFR",
+        "text": "Analytics: The agreed success metrics are instrumented from launch day (events + dashboard)",
+        "moscow": "Must",
+        "br_ids": [
+          "BR-001"
+        ],
+        "ac_ids": [
+          "AC-041"
+        ],
+        "feature_key": "",
+        "evidence": "Generated from detected features/industry — confirm the measurable target in discovery",
+        "status": "Draft",
+        "legitimate_source": ""
+      }
+    ],
+    "acceptance_criteria": [
+      {
+        "id": "AC-001",
+        "requirement_id": "FR-001",
+        "text": "Registration rejects duplicate emails/phones with a clear message",
+        "gwt": "Given the 'User registration & login' capability is deployed with its dependencies, when a user exercises it in normal operation, then registration rejects duplicate emails/phones with a clear message.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-002",
+        "requirement_id": "FR-001",
+        "text": "Passwords are stored hashed; 5 failed logins trigger a temporary lock",
+        "gwt": "Given the 'User registration & login' capability is deployed with its dependencies, when a user exercises it in normal operation, then passwords are stored hashed; 5 failed logins trigger a temporary lock.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-003",
+        "requirement_id": "FR-001",
+        "text": "Password reset link expires within 1 hour",
+        "gwt": "Given the 'User registration & login' capability is deployed with its dependencies, when a user exercises it in normal operation, then password reset link expires within 1 hour.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-004",
+        "requirement_id": "FR-002",
+        "text": "Dashboard loads in under 3 seconds with production-sized data",
+        "gwt": "Given the 'Admin dashboard & management tools' capability is deployed with its dependencies, when a user exercises it in normal operation, then dashboard loads in under 3 seconds with production-sized data.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-005",
+        "requirement_id": "FR-002",
+        "text": "Destructive actions ask for confirmation and are audit-logged",
+        "gwt": "Given the 'Admin dashboard & management tools' capability is deployed with its dependencies, when a user exercises it in normal operation, then destructive actions ask for confirmation and are audit-logged.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-006",
+        "requirement_id": "FR-002",
+        "text": "Dashboard respects role permissions",
+        "gwt": "Given the 'Admin dashboard & management tools' capability is deployed with its dependencies, when a user exercises it in normal operation, then dashboard respects role permissions.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-007",
+        "requirement_id": "FR-003",
+        "text": "Card/bank details never touch the platform's own servers (gateway-hosted)",
+        "gwt": "Given the 'Online payments (gateway integration)' capability is deployed with its dependencies, when a user exercises it in normal operation, then card/bank details never touch the platform's own servers (gateway-hosted).",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-008",
+        "requirement_id": "FR-003",
+        "text": "Failed payments leave the order unpaid with a retry path — never half-paid",
+        "gwt": "Given the 'Online payments (gateway integration)' capability is deployed with its dependencies, when a user exercises it in normal operation, then failed payments leave the order unpaid with a retry path — never half-paid.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-009",
+        "requirement_id": "FR-003",
+        "text": "Every payment has a gateway transaction ID stored for reconciliation",
+        "gwt": "Given the 'Online payments (gateway integration)' capability is deployed with its dependencies, when a user exercises it in normal operation, then every payment has a gateway transaction ID stored for reconciliation.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-010",
+        "requirement_id": "FR-004",
+        "text": "Double-booking the same slot is impossible (conflict check at save time)",
+        "gwt": "Given the 'Booking / appointment scheduling' capability is deployed with its dependencies, when a user exercises it in normal operation, then double-booking the same slot is impossible (conflict check at save time).",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-011",
+        "requirement_id": "FR-004",
+        "text": "Customer and provider both receive a confirmation notification",
+        "gwt": "Given the 'Booking / appointment scheduling' capability is deployed with its dependencies, when a user exercises it in normal operation, then customer and provider both receive a confirmation notification.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-012",
+        "requirement_id": "FR-004",
+        "text": "Cancellation follows the stated cancellation policy windows",
+        "gwt": "Given the 'Booking / appointment scheduling' capability is deployed with its dependencies, when a user exercises it in normal operation, then cancellation follows the stated cancellation policy windows.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-013",
+        "requirement_id": "FR-005",
+        "text": "At least admin + one operational role are configurable without code changes",
+        "gwt": "Given the 'Role-based access & permissions' capability is deployed with its dependencies, when a user exercises it in normal operation, then at least admin + one operational role are configurable without code changes.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-014",
+        "requirement_id": "FR-005",
+        "text": "Direct URL access to a forbidden page returns an access-denied response",
+        "gwt": "Given the 'Role-based access & permissions' capability is deployed with its dependencies, when a user exercises it in normal operation, then direct URL access to a forbidden page returns an access-denied response.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-015",
+        "requirement_id": "FR-005",
+        "text": "Role changes are written to the audit log",
+        "gwt": "Given the 'Role-based access & permissions' capability is deployed with its dependencies, when a user exercises it in normal operation, then role changes are written to the audit log.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-016",
+        "requirement_id": "FR-006",
+        "text": "Profile photo upload validates type and size",
+        "gwt": "Given the 'User / provider profiles' capability is deployed with its dependencies, when a user exercises it in normal operation, then profile photo upload validates type and size.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-017",
+        "requirement_id": "FR-006",
+        "text": "Public profiles show only fields marked public",
+        "gwt": "Given the 'User / provider profiles' capability is deployed with its dependencies, when a user exercises it in normal operation, then public profiles show only fields marked public.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-018",
+        "requirement_id": "FR-006",
+        "text": "Users can deactivate their own account",
+        "gwt": "Given the 'User / provider profiles' capability is deployed with its dependencies, when a user exercises it in normal operation, then users can deactivate their own account.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-019",
+        "requirement_id": "FR-007",
+        "text": "Report totals reconcile exactly with the underlying records",
+        "gwt": "Given the 'Reports & analytics' capability is deployed with its dependencies, when a user exercises it in normal operation, then report totals reconcile exactly with the underlying records.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-020",
+        "requirement_id": "FR-007",
+        "text": "Exports open correctly in Excel with proper headers",
+        "gwt": "Given the 'Reports & analytics' capability is deployed with its dependencies, when a user exercises it in normal operation, then exports open correctly in Excel with proper headers.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-021",
+        "requirement_id": "FR-007",
+        "text": "Reports respect the viewer's role permissions",
+        "gwt": "Given the 'Reports & analytics' capability is deployed with its dependencies, when a user exercises it in normal operation, then reports respect the viewer's role permissions.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-022",
+        "requirement_id": "FR-008",
+        "text": "Filters combine (e.g. area + price) and can be cleared in one click",
+        "gwt": "Given the 'Search & filtering' capability is deployed with its dependencies, when a user exercises it in normal operation, then filters combine (e.g. area + price) and can be cleared in one click.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-023",
+        "requirement_id": "FR-008",
+        "text": "Search returns results within 1 second on catalogue-sized data",
+        "gwt": "Given the 'Search & filtering' capability is deployed with its dependencies, when a user exercises it in normal operation, then search returns results within 1 second on catalogue-sized data.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-024",
+        "requirement_id": "FR-008",
+        "text": "Zero-result searches are logged for the admin",
+        "gwt": "Given the 'Search & filtering' capability is deployed with its dependencies, when a user exercises it in normal operation, then zero-result searches are logged for the admin.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-025",
+        "requirement_id": "FR-009",
+        "text": "Notifications trigger within 1 minute of the status change",
+        "gwt": "Given the 'Notifications (SMS / email / push)' capability is deployed with its dependencies, when a user exercises it in normal operation, then notifications trigger within 1 minute of the status change.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-026",
+        "requirement_id": "FR-009",
+        "text": "Failed sends are logged with the provider's error",
+        "gwt": "Given the 'Notifications (SMS / email / push)' capability is deployed with its dependencies, when a user exercises it in normal operation, then failed sends are logged with the provider's error.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-027",
+        "requirement_id": "FR-009",
+        "text": "Users can opt out of marketing notifications (transactional ones continue)",
+        "gwt": "Given the 'Notifications (SMS / email / push)' capability is deployed with its dependencies, when a user exercises it in normal operation, then users can opt out of marketing notifications (transactional ones continue).",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-028",
+        "requirement_id": "FR-010",
+        "text": "Only customers with a completed order/booking can review it",
+        "gwt": "Given the 'Ratings & reviews' capability is deployed with its dependencies, when a user exercises it in normal operation, then only customers with a completed order/booking can review it.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-029",
+        "requirement_id": "FR-010",
+        "text": "Average rating recalculates immediately on approval",
+        "gwt": "Given the 'Ratings & reviews' capability is deployed with its dependencies, when a user exercises it in normal operation, then average rating recalculates immediately on approval.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-030",
+        "requirement_id": "FR-010",
+        "text": "Abusive reviews can be hidden with a recorded reason",
+        "gwt": "Given the 'Ratings & reviews' capability is deployed with its dependencies, when a user exercises it in normal operation, then abusive reviews can be hidden with a recorded reason.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-031",
+        "requirement_id": "FR-011",
+        "text": "App passes store review requirements (privacy policy, account deletion path)",
+        "gwt": "Given the 'Mobile apps (iOS + Android)' capability is deployed with its dependencies, when a user exercises it in normal operation, then app passes store review requirements (privacy policy, account deletion path).",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-032",
+        "requirement_id": "FR-011",
+        "text": "Core flows work on a mid-range Android device over 4G",
+        "gwt": "Given the 'Mobile apps (iOS + Android)' capability is deployed with its dependencies, when a user exercises it in normal operation, then core flows work on a mid-range Android device over 4G.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-033",
+        "requirement_id": "FR-011",
+        "text": "App and web show identical prices/availability (single backend)",
+        "gwt": "Given the 'Mobile apps (iOS + Android)' capability is deployed with its dependencies, when a user exercises it in normal operation, then app and web show identical prices/availability (single backend).",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-034",
+        "requirement_id": "NFR-001",
+        "text": "Given the 'NFR — Performance' capability is deployed with its dependencies, when a user exercises it in normal operation, then key pages/actions respond within 2 seconds at expected peak load.",
+        "gwt": "Given the 'NFR — Performance' capability is deployed with its dependencies, when a user exercises it in normal operation, then key pages/actions respond within 2 seconds at expected peak load.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-035",
+        "requirement_id": "NFR-002",
+        "text": "Given the 'NFR — Security' capability is deployed with its dependencies, when a user exercises it in normal operation, then hTTPS everywhere, hashed passwords, role-checked access on every restricted page.",
+        "gwt": "Given the 'NFR — Security' capability is deployed with its dependencies, when a user exercises it in normal operation, then hTTPS everywhere, hashed passwords, role-checked access on every restricted page.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-036",
+        "requirement_id": "NFR-003",
+        "text": "Given the 'NFR — Availability & backup' capability is deployed with its dependencies, when a user exercises it in normal operation, then automated daily backups with a tested restore, target uptime agreed (e.g. 99.5%).",
+        "gwt": "Given the 'NFR — Availability & backup' capability is deployed with its dependencies, when a user exercises it in normal operation, then automated daily backups with a tested restore, target uptime agreed (e.g. 99.5%).",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-037",
+        "requirement_id": "NFR-004",
+        "text": "Given the 'NFR — Usability' capability is deployed with its dependencies, when a user exercises it in normal operation, then core flows completable on a mid-range Android phone over 4G.",
+        "gwt": "Given the 'NFR — Usability' capability is deployed with its dependencies, when a user exercises it in normal operation, then core flows completable on a mid-range Android phone over 4G.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-038",
+        "requirement_id": "NFR-005",
+        "text": "Given the 'NFR — Payments integrity' capability is deployed with its dependencies, when a user exercises it in normal operation, then payment state machine with idempotent callbacks; daily reconciliation report.",
+        "gwt": "Given the 'NFR — Payments integrity' capability is deployed with its dependencies, when a user exercises it in normal operation, then payment state machine with idempotent callbacks; daily reconciliation report.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-039",
+        "requirement_id": "NFR-006",
+        "text": "Given the 'NFR — Privacy (health data)' capability is deployed with its dependencies, when a user exercises it in normal operation, then health/personal data encrypted at rest, access audit-logged, consent recorded.",
+        "gwt": "Given the 'NFR — Privacy (health data)' capability is deployed with its dependencies, when a user exercises it in normal operation, then health/personal data encrypted at rest, access audit-logged, consent recorded.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-040",
+        "requirement_id": "NFR-007",
+        "text": "Given the 'NFR — Mobile quality' capability is deployed with its dependencies, when a user exercises it in normal operation, then app size and offline behaviour agreed; crash reporting enabled from day one.",
+        "gwt": "Given the 'NFR — Mobile quality' capability is deployed with its dependencies, when a user exercises it in normal operation, then app size and offline behaviour agreed; crash reporting enabled from day one.",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      },
+      {
+        "id": "AC-041",
+        "requirement_id": "NFR-008",
+        "text": "Given the 'NFR — Analytics' capability is deployed with its dependencies, when a user exercises it in normal operation, then the agreed success metrics are instrumented from launch day (events + dashboard).",
+        "gwt": "Given the 'NFR — Analytics' capability is deployed with its dependencies, when a user exercises it in normal operation, then the agreed success metrics are instrumented from launch day (events + dashboard).",
+        "label": "AC candidate — Draft, confirm with client",
+        "status": "Draft"
+      }
+    ],
+    "test_cases": [
+      {
+        "id": "TC-001",
+        "requirement_id": "FR-001",
+        "ac_id": "AC-001",
+        "scenario": "Verify: Registration rejects duplicate emails/phones with a clear message",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-002",
+        "requirement_id": "FR-001",
+        "ac_id": "AC-002",
+        "scenario": "Verify: Passwords are stored hashed; 5 failed logins trigger a temporary lock",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-003",
+        "requirement_id": "FR-001",
+        "ac_id": "AC-003",
+        "scenario": "Verify: Password reset link expires within 1 hour",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-004",
+        "requirement_id": "FR-002",
+        "ac_id": "AC-004",
+        "scenario": "Verify: Dashboard loads in under 3 seconds with production-sized data",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-005",
+        "requirement_id": "FR-002",
+        "ac_id": "AC-005",
+        "scenario": "Verify: Destructive actions ask for confirmation and are audit-logged",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-006",
+        "requirement_id": "FR-002",
+        "ac_id": "AC-006",
+        "scenario": "Verify: Dashboard respects role permissions",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-007",
+        "requirement_id": "FR-003",
+        "ac_id": "AC-007",
+        "scenario": "Verify: Card/bank details never touch the platform's own servers (gateway-hosted)",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-008",
+        "requirement_id": "FR-003",
+        "ac_id": "AC-008",
+        "scenario": "Verify: Failed payments leave the order unpaid with a retry path — never half-paid",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-009",
+        "requirement_id": "FR-003",
+        "ac_id": "AC-009",
+        "scenario": "Verify: Every payment has a gateway transaction ID stored for reconciliation",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-010",
+        "requirement_id": "FR-004",
+        "ac_id": "AC-010",
+        "scenario": "Verify: Double-booking the same slot is impossible (conflict check at save time)",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-011",
+        "requirement_id": "FR-004",
+        "ac_id": "AC-011",
+        "scenario": "Verify: Customer and provider both receive a confirmation notification",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-012",
+        "requirement_id": "FR-004",
+        "ac_id": "AC-012",
+        "scenario": "Verify: Cancellation follows the stated cancellation policy windows",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-013",
+        "requirement_id": "FR-005",
+        "ac_id": "AC-013",
+        "scenario": "Verify: At least admin + one operational role are configurable without code changes",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-014",
+        "requirement_id": "FR-005",
+        "ac_id": "AC-014",
+        "scenario": "Verify: Direct URL access to a forbidden page returns an access-denied response",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-015",
+        "requirement_id": "FR-005",
+        "ac_id": "AC-015",
+        "scenario": "Verify: Role changes are written to the audit log",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-016",
+        "requirement_id": "FR-006",
+        "ac_id": "AC-016",
+        "scenario": "Verify: Profile photo upload validates type and size",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-017",
+        "requirement_id": "FR-006",
+        "ac_id": "AC-017",
+        "scenario": "Verify: Public profiles show only fields marked public",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-018",
+        "requirement_id": "FR-006",
+        "ac_id": "AC-018",
+        "scenario": "Verify: Users can deactivate their own account",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-019",
+        "requirement_id": "FR-007",
+        "ac_id": "AC-019",
+        "scenario": "Verify: Report totals reconcile exactly with the underlying records",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-020",
+        "requirement_id": "FR-007",
+        "ac_id": "AC-020",
+        "scenario": "Verify: Exports open correctly in Excel with proper headers",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-021",
+        "requirement_id": "FR-007",
+        "ac_id": "AC-021",
+        "scenario": "Verify: Reports respect the viewer's role permissions",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-022",
+        "requirement_id": "FR-008",
+        "ac_id": "AC-022",
+        "scenario": "Verify: Filters combine (e.g. area + price) and can be cleared in one click",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-023",
+        "requirement_id": "FR-008",
+        "ac_id": "AC-023",
+        "scenario": "Verify: Search returns results within 1 second on catalogue-sized data",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-024",
+        "requirement_id": "FR-008",
+        "ac_id": "AC-024",
+        "scenario": "Verify: Zero-result searches are logged for the admin",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-025",
+        "requirement_id": "FR-009",
+        "ac_id": "AC-025",
+        "scenario": "Verify: Notifications trigger within 1 minute of the status change",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-026",
+        "requirement_id": "FR-009",
+        "ac_id": "AC-026",
+        "scenario": "Verify: Failed sends are logged with the provider's error",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-027",
+        "requirement_id": "FR-009",
+        "ac_id": "AC-027",
+        "scenario": "Verify: Users can opt out of marketing notifications (transactional ones continue)",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-028",
+        "requirement_id": "FR-010",
+        "ac_id": "AC-028",
+        "scenario": "Verify: Only customers with a completed order/booking can review it",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-029",
+        "requirement_id": "FR-010",
+        "ac_id": "AC-029",
+        "scenario": "Verify: Average rating recalculates immediately on approval",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-030",
+        "requirement_id": "FR-010",
+        "ac_id": "AC-030",
+        "scenario": "Verify: Abusive reviews can be hidden with a recorded reason",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-031",
+        "requirement_id": "FR-011",
+        "ac_id": "AC-031",
+        "scenario": "Verify: App passes store review requirements (privacy policy, account deletion path)",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-032",
+        "requirement_id": "FR-011",
+        "ac_id": "AC-032",
+        "scenario": "Verify: Core flows work on a mid-range Android device over 4G",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-033",
+        "requirement_id": "FR-011",
+        "ac_id": "AC-033",
+        "scenario": "Verify: App and web show identical prices/availability (single backend)",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-034",
+        "requirement_id": "NFR-001",
+        "ac_id": "AC-034",
+        "scenario": "Verify: Key pages/actions respond within 2 seconds at expected peak load",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-035",
+        "requirement_id": "NFR-002",
+        "ac_id": "AC-035",
+        "scenario": "Verify: HTTPS everywhere, hashed passwords, role-checked access on every restricted page",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-036",
+        "requirement_id": "NFR-003",
+        "ac_id": "AC-036",
+        "scenario": "Verify: Automated daily backups with a tested restore, target uptime agreed (e.g. 99.5%)",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-037",
+        "requirement_id": "NFR-004",
+        "ac_id": "AC-037",
+        "scenario": "Verify: Core flows completable on a mid-range Android phone over 4G",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-038",
+        "requirement_id": "NFR-005",
+        "ac_id": "AC-038",
+        "scenario": "Verify: Payment state machine with idempotent callbacks; daily reconciliation report",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-039",
+        "requirement_id": "NFR-006",
+        "ac_id": "AC-039",
+        "scenario": "Verify: Health/personal data encrypted at rest, access audit-logged, consent recorded",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-040",
+        "requirement_id": "NFR-007",
+        "ac_id": "AC-040",
+        "scenario": "Verify: App size and offline behaviour agreed; crash reporting enabled from day one",
+        "status": "Not run"
+      },
+      {
+        "id": "TC-041",
+        "requirement_id": "NFR-008",
+        "ac_id": "AC-041",
+        "scenario": "Verify: The agreed success metrics are instrumented from launch day (events + dashboard)",
+        "status": "Not run"
+      }
+    ],
+    "features": [
+      {
+        "key": "auth",
+        "name": "User registration & login",
+        "moscow": "Must",
+        "dev_days": 5.0,
+        "requirement_id": "FR-001"
+      },
+      {
+        "key": "dashboard",
+        "name": "Admin dashboard & management tools",
+        "moscow": "Must",
+        "dev_days": 6.0,
+        "requirement_id": "FR-002"
+      },
+      {
+        "key": "payments",
+        "name": "Online payments (gateway integration)",
+        "moscow": "Must",
+        "dev_days": 6.0,
+        "requirement_id": "FR-003"
+      },
+      {
+        "key": "booking",
+        "name": "Booking / appointment scheduling",
+        "moscow": "Must",
+        "dev_days": 7.0,
+        "requirement_id": "FR-004"
+      },
+      {
+        "key": "roles",
+        "name": "Role-based access & permissions",
+        "moscow": "Should",
+        "dev_days": 4.0,
+        "requirement_id": "FR-005"
+      },
+      {
+        "key": "profiles",
+        "name": "User / provider profiles",
+        "moscow": "Should",
+        "dev_days": 4.0,
+        "requirement_id": "FR-006"
+      },
+      {
+        "key": "reports",
+        "name": "Reports & analytics",
+        "moscow": "Should",
+        "dev_days": 5.0,
+        "requirement_id": "FR-007"
+      },
+      {
+        "key": "search",
+        "name": "Search & filtering",
+        "moscow": "Should",
+        "dev_days": 4.0,
+        "requirement_id": "FR-008"
+      },
+      {
+        "key": "notifications",
+        "name": "Notifications (SMS / email / push)",
+        "moscow": "Should",
+        "dev_days": 4.0,
+        "requirement_id": "FR-009"
+      },
+      {
+        "key": "ratings",
+        "name": "Ratings & reviews",
+        "moscow": "Should",
+        "dev_days": 3.0,
+        "requirement_id": "FR-010"
+      },
+      {
+        "key": "mobile",
+        "name": "Mobile apps (iOS + Android)",
+        "moscow": "Should",
+        "dev_days": 18.0,
+        "requirement_id": "FR-011"
+      }
+    ],
+    "dev_total_days": 66.0,
+    "extra_edges": []
+  },
+  "traceability_health": {
+    "counts": {
+      "objectives": 2,
+      "br": 6,
+      "fr": 11,
+      "nfr": 8,
+      "ac": 41,
+      "tc": 41,
+      "features": 11
+    },
+    "fr_coverage_pct": 100.0,
+    "ac_tc_coverage_pct": 100.0,
+    "orphan_count": 0,
+    "untestable_ac_count": 0,
+    "unmeasurable_nfr_count": 6,
+    "must_fr_no_negative_ac": 3,
+    "error_count": 6,
+    "warning_count": 7,
+    "dev_total_days": 66.0,
+    "status": "Draft — health panel always shown, gaps never hidden"
+  },
+  "traceability_issues": [
+    {
+      "code": "br_uncovered",
+      "severity": "warning",
+      "item": "BR-002",
+      "message": "BR-002 is served by no FR/NFR."
+    },
+    {
+      "code": "br_uncovered",
+      "severity": "warning",
+      "item": "BR-003",
+      "message": "BR-003 is served by no FR/NFR."
+    },
+    {
+      "code": "br_uncovered",
+      "severity": "warning",
+      "item": "BR-004",
+      "message": "BR-004 is served by no FR/NFR."
+    },
+    {
+      "code": "br_uncovered",
+      "severity": "warning",
+      "item": "BR-005",
+      "message": "BR-005 is served by no FR/NFR."
+    },
+    {
+      "code": "nfr_unmeasurable",
+      "severity": "error",
+      "item": "AC-035",
+      "message": "NFR acceptance has no number+unit; threshold is <<TBC with client>>, never invented."
+    },
+    {
+      "code": "nfr_unmeasurable",
+      "severity": "error",
+      "item": "AC-037",
+      "message": "NFR acceptance has no number+unit; threshold is <<TBC with client>>, never invented."
+    },
+    {
+      "code": "nfr_unmeasurable",
+      "severity": "error",
+      "item": "AC-038",
+      "message": "NFR acceptance has no number+unit; threshold is <<TBC with client>>, never invented."
+    },
+    {
+      "code": "nfr_unmeasurable",
+      "severity": "error",
+      "item": "AC-039",
+      "message": "NFR acceptance has no number+unit; threshold is <<TBC with client>>, never invented."
+    },
+    {
+      "code": "nfr_unmeasurable",
+      "severity": "error",
+      "item": "AC-040",
+      "message": "NFR acceptance has no number+unit; threshold is <<TBC with client>>, never invented."
+    },
+    {
+      "code": "nfr_unmeasurable",
+      "severity": "error",
+      "item": "AC-041",
+      "message": "NFR acceptance has no number+unit; threshold is <<TBC with client>>, never invented."
+    },
+    {
+      "code": "must_fr_no_negative_ac",
+      "severity": "warning",
+      "item": "FR-002",
+      "message": "Must FR has no negative/boundary AC candidate; add one (thresholds <<TBC with client>>) before sign-off."
+    },
+    {
+      "code": "must_fr_no_negative_ac",
+      "severity": "warning",
+      "item": "FR-003",
+      "message": "Must FR has no negative/boundary AC candidate; add one (thresholds <<TBC with client>>) before sign-off."
+    },
+    {
+      "code": "must_fr_no_negative_ac",
+      "severity": "warning",
+      "item": "FR-004",
+      "message": "Must FR has no negative/boundary AC candidate; add one (thresholds <<TBC with client>>) before sign-off."
+    }
+  ],
+  "adr_register": [
+    {
+      "id": "ADR-001",
+      "decision": "Proposed technology stack (TO CONFIRM)",
+      "context": "C — mobile is explicitly in scope; pair it with the option-B API backend.",
+      "alternatives": "A — Rapid monolith (Laravel / WordPress-class); B — Modern web stack (React/Next.js + Node or Laravel API + PostgreSQL/MySQL); C — Cross-platform mobile-first (Flutter + API backend)",
+      "trade_offs": "Fastest to launch; harder to scale complex features and mobile APIs later.; Balanced cost, hireability and scalability. Recommended default for this brief.; One codebase for iOS+Android; web becomes a companion. Higher design/QA surface.",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    },
+    {
+      "id": "ADR-002",
+      "decision": "Presentation: Responsive web app + cross-platform mobile app (iOS/Android) (TO CONFIRM)",
+      "context": "Design system first (components, brand) so web/mobile stay consistent.",
+      "alternatives": "<<TBC with client>>",
+      "trade_offs": "<<TBC with client>>",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    },
+    {
+      "id": "ADR-003",
+      "decision": "Application / API: Modular backend API serving web (and mobile); role-based access control (TO CONFIRM)",
+      "context": "One API for all clients keeps business rules in a single place.",
+      "alternatives": "<<TBC with client>>",
+      "trade_offs": "<<TBC with client>>",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    },
+    {
+      "id": "ADR-004",
+      "decision": "Data: Relational database (PostgreSQL or MySQL) + file storage for uploads; daily automated backups (TO CONFIRM)",
+      "context": "Data model designed around the core entities found in the brief: Customer / service user, Service provider / seller, Administrator / operations.",
+      "alternatives": "<<TBC with client>>",
+      "trade_offs": "<<TBC with client>>",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    },
+    {
+      "id": "ADR-005",
+      "decision": "Integrations: Payment gateway, SMS gateway, Email service (TO CONFIRM)",
+      "context": "Each integration needs client-owned accounts and sandbox access during build.",
+      "alternatives": "<<TBC with client>>",
+      "trade_offs": "<<TBC with client>>",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    },
+    {
+      "id": "ADR-006",
+      "decision": "Infrastructure: Cloud hosting with staging + production environments, CI/CD pipeline, uptime monitoring (TO CONFIRM)",
+      "context": "Staging mirrors production so the client approves exactly what ships.",
+      "alternatives": "<<TBC with client>>",
+      "trade_offs": "<<TBC with client>>",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    },
+    {
+      "id": "ADR-007",
+      "decision": "Security & quality: HTTPS everywhere, hashed passwords, input validation, audit log for admin actions; QA on every release (TO CONFIRM)",
+      "context": "Security requirements scale up if payments or health/personal data are in scope (see risks).",
+      "alternatives": "<<TBC with client>>",
+      "trade_offs": "<<TBC with client>>",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    },
+    {
+      "id": "ADR-008",
+      "decision": "Analytics: Event tracking for the agreed launch KPIs + admin reports (TO CONFIRM)",
+      "context": "Instrument from day one — retrofitting analytics loses the launch baseline.",
+      "alternatives": "<<TBC with client>>",
+      "trade_offs": "<<TBC with client>>",
+      "status": "Proposed — Draft, TO CONFIRM with client/architect",
+      "owner": "Solution architect (TO CONFIRM)",
+      "confidence": "Low — uncalibrated"
+    }
+  ],
+  "benefits_register": [
+    {
+      "id": "BEN-001",
+      "objective_id": "OBJ-001",
+      "benefit": "Resolve the problem stated in the brief",
+      "baseline": "Unknown — not measured",
+      "target": "<<TBC with client>>",
+      "measurement": "<<TBC with client>>",
+      "owner": "Business owner (TO CONFIRM)",
+      "frequency": "<<TBC with client>>",
+      "evidence_status": "Not measured — Draft, TO CONFIRM",
+      "status": "Draft"
+    },
+    {
+      "id": "BEN-002",
+      "objective_id": "OBJ-002",
+      "benefit": "Achieve the business goal stated in the brief",
+      "baseline": "Unknown — not measured",
+      "target": "<<TBC with client>>",
+      "measurement": "<<TBC with client>>",
+      "owner": "Business owner (TO CONFIRM)",
+      "frequency": "<<TBC with client>>",
+      "evidence_status": "Not measured — Draft, TO CONFIRM",
+      "status": "Draft"
+    }
+  ],
+  "pack_tiers": {
+    "decision": {
+      "audience": "Client / sponsor (decision)",
+      "files": [
+        "02_scope_and_approach_draft.md",
+        "01_requirements_BRD.md",
+        "07_estimate.csv",
+        "06_gaps_and_risks.csv",
+        "16_adr_and_benefits_registers.md"
+      ]
+    },
+    "ba_architecture": {
+      "audience": "BA / architecture",
+      "files": [
+        "11_traceability_matrix.md",
+        "12_asis_tobe_process.md",
+        "13_stakeholders_raci_change.md",
+        "14_evidence_and_risk_register.md",
+        "03_research_scaffold.md",
+        "10_industry_pack_and_nfr.md",
+        "17_traceability_health.md"
+      ]
+    },
+    "delivery": {
+      "audience": "Delivery / QA team",
+      "files": [
+        "05_features_scope.csv",
+        "09_acceptance_criteria.md",
+        "04_user_flows.md",
+        "15_three_point_estimate_and_assumptions.md",
+        "18_backlog_jira.csv",
+        "19_backlog_azure_devops.csv",
+        "08_original_brief.txt",
+        "00_project_model.scopeiq.json",
+        "00_pack_index.md"
+      ]
+    }
+  },
+  "document_control": {
+    "version": "0.1-draft",
+    "status": "Draft",
+    "generated_on": "TO CONFIRM"
+  },
+  "artefacts": [
+    {
+      "artefact": "Scope & Approach (Draft)",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Requirements (BRD)",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Research scaffold",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "User flows",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Feature/scope catalogue",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Elicitation & risk register",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Estimate (waterfall + range)",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Acceptance criteria",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Industry pack & NFRs",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Traceability matrix",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "AS-IS/TO-BE process model",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Stakeholders/RACI/change control",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Evidence & risk register",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "Three-point estimate & assumptions",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    },
+    {
+      "artefact": "ProjectModel JSON",
+      "status": "Draft",
+      "reviewed_by": null,
+      "reviewed_on": null
+    }
+  ],
+  "honesty": {
+    "no_invented_market_facts": "No market sizes, competitor names/prices or regulatory conclusions are generated.",
+    "estimate_status": "Uncalibrated P50-P80 range at a user-supplied rate; not a price, quote or delivery-date commitment.",
+    "human_decisions": "Scope approval, pricing, risk acceptance and sign-off remain human acts."
+  }
+}
