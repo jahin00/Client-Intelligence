@@ -1,0 +1,63 @@
+{
+  "healthcare": {
+    "aliases": ["health", "clinic", "medical", "hospital", "pharma"],
+    "market_summary": "Digital patient engagement and appointment platforms are growing, with strong demand for secure, accessible booking and records.",
+    "trends": ["Telehealth adoption", "Patient self-service portals", "Data-protection scrutiny"],
+    "personas": [
+      {"name": "Patient", "goals": "Book quickly, find accurate info on mobile", "pains": "Slow forms, unclear pricing"},
+      {"name": "Clinic administrator", "goals": "Reduce no-shows, manage schedules", "pains": "Manual phone bookings"}
+    ],
+    "typical_competitors": [
+      {"name": "Generic booking marketplace", "positioning": "Broad listings, low clinical focus"},
+      {"name": "EHR vendor patient portal", "positioning": "Tied to one EHR, limited design flexibility"}
+    ]
+  },
+  "retail": {
+    "aliases": ["ecommerce", "e-commerce", "shop", "store", "fashion"],
+    "market_summary": "Online retail competes on checkout speed, mobile conversion, and personalization.",
+    "trends": ["Mobile-first checkout", "Social commerce", "Personalized recommendations"],
+    "personas": [
+      {"name": "Mobile shopper", "goals": "Fast checkout, reliable delivery info", "pains": "Forced sign-up, slow pages"},
+      {"name": "Repeat buyer", "goals": "Reorder easily", "pains": "No saved details"}
+    ],
+    "typical_competitors": [
+      {"name": "Large marketplace", "positioning": "Wide selection, price-driven"},
+      {"name": "DTC brand site", "positioning": "Strong brand story, narrow catalog"}
+    ]
+  },
+  "education": {
+    "aliases": ["school", "university", "training", "edtech", "academy"],
+    "market_summary": "Online learning platforms compete on course quality, completion rates, and accessibility.",
+    "trends": ["Hybrid learning", "Micro-credentials", "Mobile learning"],
+    "personas": [
+      {"name": "Learner", "goals": "Clear progress, flexible schedule", "pains": "Low completion, unclear next steps"},
+      {"name": "Instructor", "goals": "Publish and track courses", "pains": "Fragmented tools"}
+    ],
+    "typical_competitors": [
+      {"name": "Large MOOC platform", "positioning": "Broad catalog, certificate-led"},
+      {"name": "Niche course marketplace", "positioning": "Specialized content, weaker tooling"}
+    ]
+  },
+  "finance": {
+    "aliases": ["fintech", "bank", "insurance", "lending", "payments"],
+    "market_summary": "Financial services buyers expect strong security, compliance, and clear account workflows.",
+    "trends": ["Digital onboarding (KYC)", "Embedded finance", "Open banking APIs"],
+    "personas": [
+      {"name": "Retail customer", "goals": "Open account and track money easily", "pains": "Long onboarding"},
+      {"name": "Compliance officer", "goals": "Audit trails and controls", "pains": "Manual reporting"}
+    ],
+    "typical_competitors": [
+      {"name": "Neobank app", "positioning": "Fast onboarding, limited products"},
+      {"name": "Incumbent bank portal", "positioning": "Full product range, dated experience"}
+    ]
+  },
+  "general": {
+    "aliases": [],
+    "market_summary": "No industry template matched. Market conditions must be researched with the client.",
+    "trends": [],
+    "personas": [
+      {"name": "Primary customer", "goals": "To be defined with the client", "pains": "To be defined with the client"}
+    ],
+    "typical_competitors": []
+  }
+}

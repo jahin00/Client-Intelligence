@@ -1,0 +1,4 @@
+# Optional: OCR for scanned PDFs and images. Installed separately so that a Python version
+# without OCR wheels does not block the rest of the app. Needs Python 3.9+.
+rapidocr>=3.0
+onnxruntime>=1.16
