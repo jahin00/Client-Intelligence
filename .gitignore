@@ -1,0 +1,8 @@
+backend/.venv/
+backend/data/*
+!backend/data/industry_profiles.json
+backend/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+**/__pycache__/
+.env
