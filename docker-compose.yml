@@ -1,0 +1,24 @@
+# Runs the full stack for a server deployment. The desktop app (launch.sh / launch.bat) needs no Docker.
+# Local model: set CIP_LLM_PROVIDER=ollama and run an Ollama service (no API key needed).
+services:
+  api:
+    build: ./backend
+    environment:
+      CIP_LLM_PROVIDER: ${CIP_LLM_PROVIDER:-mock}
+      CIP_OLLAMA_URL: http://ollama:11434
+      CIP_RESEARCH_MODE: ${CIP_RESEARCH_MODE:-fixture}
+    volumes: [cip-data:/data]
+    restart: unless-stopped
+  web:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [api]
+    restart: unless-stopped
+    # Note: no sign-in in this version. Do not expose this port to the internet without adding authentication.
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local-model"]
+    volumes: [ollama:/root/.ollama]
+volumes:
+  cip-data:
+  ollama:
